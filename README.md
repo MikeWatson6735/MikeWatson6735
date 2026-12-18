@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm MikeWatson6735 ✌️
 
-<!--
-**MikeWatson6735/MikeWatson6735** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher who is into puzzles and retro computing
 
-Here are some ideas to get you started:
+> Howdy! Linux and self-hosting • Self-taught programmer • Python & Flask 🎲 ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Exploring automation; Learning Rust and OCaml.
+
+**What do you work with?**
+Kotlin & Android, OCaml, Java, Python, Go & Rust, TypeScript & Node.js.
+
+**What do you do?**
+I'm a security researcher. Lifelong learner. Based in Austin United States.
+
+**Which languages do you speak?**
+Learning Slovak & Romanian.
+
+**What are you interested in?**
+Mostly type systems, testing and automation.
